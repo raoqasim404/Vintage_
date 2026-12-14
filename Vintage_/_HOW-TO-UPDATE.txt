@@ -1,0 +1,11 @@
+THIS REPLACES EVERYTHING IN THE VINTAGE_ REPO (older files are stale).
+
+OPTION A - GitHub website (easiest):
+  1. github.com/raoqasim404/Vintage_ -> select ALL files -> Delete commit
+  2. "Add file" -> "Upload files" -> drag ALL contents of this zip (folders too) -> commit
+  3. Vercel redeploys automatically (or open the project -> Deployments -> Redeploy)
+
+OPTION B - git on your machine:
+  git clone https://github.com/raoqasim404/Vintage_.git
+  (copy this zip's contents over the clone, overwrite all)
+  git add -A && git commit -m "final site" && git push
